@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Champion Syndicate Fighter Management</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="top">
+        <div class="brand">
+          <img src="logo.png" alt="Champion Syndicate logo" />
+          <div>
+          <p>Internal Builder</p>
+          <h1>Champion Syndicate Fighter Management</h1>
+          </div>
+        </div>
+        <button id="printBtn" type="button">Print Bill</button>
+      </header>
+
+      <section class="panel form-panel">
+        <h2>Fighter / Client Info</h2>
+        <div class="grid">
+          <label>Fighter Name<input id="fighterName" /></label>
+          <label>Ring Name<input id="ringName" /></label>
+          <label>Bill To / Client<input id="client" /></label>
+          <label>Contact Name<input id="contactName" /></label>
+          <label>Email<input id="email" type="email" /></label>
+          <label>Phone<input id="phone" /></label>
+          <label>Package Start<input id="startDate" type="date" /></label>
+          <label>Package End<input id="endDate" type="date" /></label>
+        </div>
+        <label>Notes<textarea id="notes" rows="3"></textarea></label>
+      </section>
+
+      <section class="layout">
+        <div class="panel">
+          <div class="section-title">
+            <h2>Services</h2>
+          </div>
+          <div class="services" id="services"></div>
+        </div>
+
+        <aside class="panel summary">
+          <h2>Totals</h2>
+          <label class="setup-check">
+            <input id="includeConsulting" type="checkbox" checked />
+            Include Consulting
+          </label>
+          <div><span>Consulting</span><strong id="consultingTotal">$100</strong></div>
+          <div><span>Package Price</span><strong id="packageTotal">$0</strong></div>
+          <div><span>Internal Budget</span><strong id="internalTotal">$0</strong></div>
+          <div><span>Gross Profit</span><strong id="profitTotal">$0</strong></div>
+          <label>Deposit<input id="deposit" type="number" min="0" step="1" value="0" /></label>
+          <button id="clearBtn" type="button" class="secondary">Clear Form</button>
+          <p class="small">Internal budget numbers are hidden when printed.</p>
+        </aside>
+      </section>
+
+      <section class="print-document" id="printDocument">
+        <div class="print-brand">
+          <img src="logo.png" alt="Champion Syndicate logo" />
+          <h1>Fighter Development Package</h1>
+        </div>
+        <div class="facts">
+          <div><span>Fighter</span><strong data-print="fighterName"></strong></div>
+          <div><span>Ring Name</span><strong data-print="ringName"></strong></div>
+          <div><span>Client</span><strong data-print="client"></strong></div>
+          <div><span>Agreement Period</span><strong id="printPeriod"></strong></div>
+          <div><span>Contact</span><strong data-print="contactName"></strong></div>
+          <div><span>Email / Phone</span><strong id="printContact"></strong></div>
+        </div>
+
+        <h2>Included Services</h2>
+        <table>
+          <thead>
+            <tr id="printHead"></tr>
+          </thead>
+          <tbody id="printLines"></tbody>
+        </table>
+
+        <h2>Package Investment</h2>
+        <div class="investment">
+          <div><span>Total Fighter Development Package</span><strong id="printTotal"></strong></div>
+          <div><span>Deposit</span><strong id="printDeposit"></strong></div>
+          <div><span>Remaining Balance</span><strong id="printBalance"></strong></div>
+        </div>
+
+        <h2>Agreement Notes</h2>
+        <p id="printNotes"></p>
+        <p>
+          This package includes only the services and quantities listed above during the agreement period.
+          Additional services, added quantities, travel, shipping, fulfillment, media buys, or merchandise beyond the listed order are not included unless agreed in writing.
+        </p>
+
+        <div class="signatures">
+          <span>Client Signature</span>
+          <span>Champion Syndicate Representative</span>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
