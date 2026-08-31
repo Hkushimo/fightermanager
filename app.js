@@ -4,8 +4,7 @@ const services = [
   ["Fight Trailer Video", "Video", "Per Video", 350, 250],
   ["Brand Identity Design", "Branding", "Per Package", 150, 0],
   ["Merchandise Order", "Merchandise", "Per Order", 350, 200],
-  ["Flyer Design", "Graphics", "Per Flyer", 40, 0],
-  ["Sponsor Pitch Graphic", "Graphics", "Per Graphic", 100, 40],
+  ["Social Media Graphics", "Graphics", "Per Graphic", 40, 0],
   ["Professional Photo Shoot", "Photography", "Per Shoot", 250, 125],
   ["Blog Publication", "Media", "Per Post", 100, 0]
 ];
