@@ -1,8 +1,8 @@
 const services = [
-  ["Podcast Appearance with Clips", "Podcast / Media", "Per Appearance", 350, 175],
-  ["Training Montage", "Video", "Per Video", 350, 250],
-  ["Fight Trailer", "Video", "Per Video", 350, 250],
-  ["Branding Design", "Branding", "Per Package", 150, 0],
+  ["Podcast Appearance with Social Clips", "Podcast / Media", "Per Appearance", 350, 175],
+  ["Training Montage Video", "Video", "Per Video", 350, 250],
+  ["Fight Trailer Video", "Video", "Per Video", 350, 250],
+  ["Brand Identity Design", "Branding", "Per Package", 150, 0],
   ["Merchandise Order", "Merchandise", "Per Order", 350, 200],
   ["Flyer Design", "Graphics", "Per Flyer", 40, 0],
   ["Sponsor Pitch Graphic", "Graphics", "Per Graphic", 100, 40],
