@@ -1,0 +1,4 @@
+node_modules
+gpt_api.txt
+.env
+npm-debug.log*
